@@ -1,0 +1,24 @@
+{
+  "name": "opencode-plugin-session-selector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An exact-directory session picker for OpenCode",
+  "license": "UNLICENSED",
+  "type": "module",
+  "packageManager": "bun@1.4.4",
+  "exports": {
+    "./tui": "./plugin.ts"
+  },
+  "files": ["plugin.ts", "session-resume-here.ts"],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.3.2"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.4",
+    "typescript": "7.0.2"
+  }
+}
